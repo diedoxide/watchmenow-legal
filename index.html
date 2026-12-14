@@ -4,28 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="mcNbl_n_iX11WVrCzmsmlA8EUX5ue11U4WgEmvE_2vk" />
-  <title>WatchMeNow — Suivi de films et séries</title>
+  <title>WatchMeNow — Accueil et assistance pour iPhone</title>
   <style>
-    :root { color-scheme: dark; --bg:#0d0d12; --card:#181822; --text:#f0f0f5; --muted:#b6b6c7; --accent:#ff5360; }
-    body { margin:0; padding:32px 16px; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    main { max-width:760px; margin:auto; padding:clamp(20px,5vw,40px); background:var(--card); border-radius:18px; }
-    h1 { line-height:1.2; } h2 { margin-top:2em; font-size:1.2em; } p,li { max-width:70ch; }
-    a { color:#76d9f2; } strong { color:white; } .brand { color:var(--accent); font-weight:700; letter-spacing:.02em; }
+    :root { color-scheme: dark; --bg:#0d0d12; --card:#181822; --text:#f0f0f5; --line:#393946; --link:#76d9f2; --accent:#ff7581; }
+    @media (prefers-color-scheme: light) {
+      :root { color-scheme: light; --bg:#f4f4f8; --card:#fff; --text:#20202a; --line:#dedee8; --link:#045d7a; --accent:#b11d3c; }
+    }
+    body { margin:0; padding:24px 12px; background:var(--bg); color:var(--text); font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere; }
+    main { max-width:740px; margin:auto; padding:clamp(16px,5vw,44px); background:var(--card); border-radius:18px; }
+    h1,h2 { line-height:1.25; text-wrap:balance; }
+    h1 { font-size:clamp(1.7rem,5vw,2.4rem); margin:.4em 0; }
+    h2 { font-size:1.35rem; margin-top:1.5em; padding-top:1em; border-top:1px solid var(--line); }
+    .brand { color:var(--accent); font-weight:750; letter-spacing:.02em; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
   </style>
 </head>
 <body>
 <main>
   <div class="brand">WatchMeNow</div>
-  <h1>Garde le fil de tes films, séries et animés</h1>
-  <p>WatchMeNow est une application iPhone de suivi personnel. Ajoute les titres à voir, marque les films vus et coche les épisodes au fil de ta progression. Retrouve tes favoris, notes et statistiques dans une bibliothèque que tu peux aussi exporter.</p>
+  <h1>Gardez le fil de vos films, séries et animés</h1>
+  <p>WatchMeNow vous aide à retrouver le prochain épisode à regarder, à noter les films que vous avez vus et à suivre les prochaines sorties. Sur iPhone, choisissez <strong>« Je visite incognito »</strong> pour commencer sans compte.</p>
 
-  <h2>Un compte reste facultatif</h2>
-  <p>Tu peux utiliser WatchMeNow hors ligne, sans créer de compte. Si tu choisis de te connecter avec Apple, l'app sauvegarde ta bibliothèque dans ton iCloud privé. Si tu choisis Google, elle utilise seulement son dossier privé dans ton Google Drive pour sauvegarder et retrouver ta bibliothèque. Elle ne lit pas tes e-mails Gmail ni tes autres fichiers Drive.</p>
+  <h2>Assistance</h2>
+  <p>Écrivez à <a href="mailto:support@xquizme.com">support@xquizme.com</a> ou ouvrez <strong>Profil › Réglages › Signaler un problème</strong>. Précisez ce que vous faisiez et ce qui s’est passé. L’app prépare un e-mail modifiable avec sa version, le modèle de l’appareil et la version du système. Aucun envoi n’est automatique.</p>
 
-  <h2>Tes données</h2>
-  <p>Tu peux te déconnecter, exporter ta bibliothèque ou supprimer les données du compte depuis les réglages de l'app. Les détails sur l'utilisation, la conservation et la suppression des données figurent dans la <a href="privacy-policy.html">politique de confidentialité</a>.</p>
+  <h2>Bibliothèque et synchronisation</h2>
+  <p>La bibliothèque reste consultable et modifiable hors ligne. Le catalogue, les bandes-annonces et la synchronisation nécessitent une connexion Internet.</p>
+  <p>Sur iPhone, vous pouvez synchroniser votre bibliothèque avec iCloud en choisissant Apple ou avec Google Drive en choisissant Google. L’accès à Drive se limite au dossier privé de WatchMeNow pour y enregistrer et restaurer votre bibliothèque. L’app ne lit ni vos autres fichiers Drive ni vos e-mails Gmail.</p>
 
-  <p>Une question ? <a href="mailto:support@xquizme.com">support@xquizme.com</a></p>
+  <h2>Vos données</h2>
+  <p>Dans <strong>Profil › Réglages</strong>, vous pouvez exporter votre bibliothèque en JSON ou CSV. Pour supprimer une copie synchronisée depuis l’iPhone, ouvrez <strong>Compte et sauvegarde › Supprimer mon compte</strong>. Vous pouvez conserver la bibliothèque sur cet iPhone ou l’effacer avec le compte.</p>
+  <p>Consultez la <a href="privacy-policy.html">politique de confidentialité</a> pour connaître les données utilisées, les <a href="privacy-policy.html#suppression">options de suppression sur iPhone</a> et les <a href="privacy-policy.html#android">particularités de la version Android</a>.</p>
 </main>
 </body>
 </html>

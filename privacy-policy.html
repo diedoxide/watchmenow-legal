@@ -5,91 +5,149 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Politique de confidentialité — WatchMeNow</title>
   <style>
-    :root { color-scheme: dark; --bg:#0d0d12; --card:#181822; --text:#f0f0f5; --muted:#b6b6c7; --accent:#e50914; }
-    body { margin:0; padding:32px 16px; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    main { max-width:760px; margin:auto; padding:clamp(20px,5vw,40px); background:var(--card); border-radius:18px; }
-    h1 { line-height:1.2; } h2 { margin-top:2em; font-size:1.2em; } p,li { max-width:70ch; }
-    .date { color:var(--muted); } a { color:#76d9f2; } strong { color:white; }
-    .brand { color:#ff5360; font-weight:700; letter-spacing:.02em; }
+    :root { color-scheme: dark; --bg:#0d0d12; --card:#181822; --text:#f0f0f5; --muted:#b6b6c7; --line:#393946; --link:#76d9f2; --accent:#ff7581; }
+    @media (prefers-color-scheme: light) {
+      :root { color-scheme: light; --bg:#f4f4f8; --card:#fff; --text:#20202a; --muted:#525262; --line:#dedee8; --link:#045d7a; --accent:#b11d3c; }
+    }
+    body { margin:0; padding:24px 12px; background:var(--bg); color:var(--text); font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere; }
+    main { max-width:740px; margin:auto; padding:clamp(16px,5vw,44px); background:var(--card); border-radius:18px; }
+    h1,h2,h3 { line-height:1.25; text-wrap:balance; scroll-margin-top:1rem; }
+    h1 { font-size:clamp(1.7rem,5vw,2.4rem); margin:.4em 0; }
+    h2 { font-size:1.35rem; margin-top:1.8em; padding-top:1.2em; border-top:1px solid var(--line); }
+    h3 { font-size:1.1rem; margin-top:1.5em; }
+    ul { padding-left:1.3em; } li+li { margin-top:.75em; }
+    .date { margin:0 0 1.6em; color:var(--muted); }
+    .brand { color:var(--accent); font-weight:750; letter-spacing:.02em; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+    nav { display:flex; flex-wrap:wrap; gap:0 20px; margin-top:1.5em; }
+    nav a { display:inline-flex; align-items:center; min-height:44px; }
+    code { font-size:.94em; }
   </style>
 </head>
 <body>
 <main>
   <div class="brand">WatchMeNow</div>
-  <h1>Politique de confidentialité</h1>
-  <p class="date">Dernière mise à jour : 9 octobre 2026</p>
+  <h1 id="debut">Politique de confidentialité</h1>
+  <p class="date">Mise à jour le <time datetime="2026-12-14">14 décembre 2026</time></p>
+  <p>Sur iPhone, choisissez <strong>« Je visite incognito »</strong> pour utiliser WatchMeNow sans compte. Vous pouvez consulter et modifier votre bibliothèque hors ligne. Même sans compte, la recherche en ligne, les affiches et les bandes-annonces font appel à des services externes.</p>
 
-  <p>WatchMeNow permet de suivre des films, séries et animés sans créer de compte. L'application ne contient ni publicité ni outil de suivi publicitaire. Elle n'utilise pas de service d'analyse d'audience pour mesurer votre utilisation de la bibliothèque. Les services externes nécessaires à la connexion, aux sauvegardes et aux informations sur les titres sont décrits ci-dessous.</p>
+  <p>WatchMeNow ne vend pas vos données et n’affiche pas de publicité dans votre bibliothèque. L’app n’intègre ni outil de suivi publicitaire ni service de mesure d’audience de votre bibliothèque. Cette page décrit la version iPhone. Une section en fin de page précise les différences sur Android.</p>
 
-  <h2>Données conservées sur l'appareil</h2>
+  <nav aria-label="Accès rapide">
+    <a href="#bibliotheque">Bibliothèque</a>
+    <a href="#connexion">Synchronisation</a>
+    <a href="#catalogue">Services externes</a>
+    <a href="#conservation">Conservation</a>
+    <a href="#suppression">Suppression</a>
+    <a href="#android">Android</a>
+    <a href="#assistance">Contact</a>
+  </nav>
 
-  <p>Votre bibliothèque, vos épisodes vus, notes, favoris, dates de visionnage et préférences sont enregistrés sur votre appareil. Les titres saisis manuellement et les images que vous choisissez comme affiches font aussi partie de cette bibliothèque. Le sélecteur de photos donne accès aux images que vous sélectionnez, sans importer toute votre photothèque. L'application crée aussi jusqu'à cinq sauvegardes automatiques dans <strong>Fichiers &gt; WatchMeNow &gt; Sauvegardes</strong>. Les exports que vous choisissez de partager peuvent être conservés à l'emplacement que vous sélectionnez.</p>
+  <h2 id="bibliotheque">Votre bibliothèque sur iPhone</h2>
 
-  <p>Les rappels sont des notifications locales programmées sur l'appareil. Ils ne nécessitent pas l'envoi de votre bibliothèque à un serveur de notifications WatchMeNow.</p>
+  <p>L’app enregistre sur l’iPhone vos titres, épisodes, dates de visionnage, notes, favoris, préférences et rappels. Elle calcule vos statistiques et prépare le récapitulatif des épisodes vus sur l’appareil.</p>
 
-  <h2>Compte Apple et synchronisation iCloud</h2>
+  <p><strong>Images et historiques.</strong> Le sélecteur de photos donne accès aux seules images que vous choisissez comme affiches. Si vous importez un historique Letterboxd, TV Time ou Trakt, l’app lit sur l’appareil le fichier sélectionné. Les éléments dont vous confirmez l’import rejoignent votre bibliothèque et ses sauvegardes.</p>
 
-  <p>Si vous choisissez <strong>Se connecter avec Apple</strong>, l'application conserve sur l'appareil l'identifiant fourni par Apple, ainsi que votre nom et votre adresse e-mail si Apple les transmet et que vous choisissez de les partager. Ces informations servent à afficher votre compte et à activer la synchronisation ; elles ne sont pas envoyées à TMDB.</p>
+  <p><strong>Sauvegardes et partages.</strong> L’app conserve jusqu’à cinq sauvegardes automatiques par bibliothèque dans <strong>Fichiers › WatchMeNow › Sauvegardes</strong>. Ces fichiers peuvent contenir votre historique et vos affiches personnelles. Vous pouvez exporter votre bibliothèque en JSON ou CSV et partager une fiche en image. Choisissez avec soin l’emplacement ou le destinataire de ces copies.</p>
 
-  <p>Une copie JSON de votre bibliothèque est enregistrée dans la base <strong>CloudKit privée de votre compte iCloud</strong> pour synchroniser vos appareils Apple. Cette copie contient les titres suivis, votre progression, vos notes et les autres informations de votre bibliothèque. L'application ne publie pas de profil public. Elle tente de supprimer tout ancien profil public créé par une version antérieure lors de la synchronisation.</p>
+  <p><strong>Notifications.</strong> Avec votre autorisation, l’iPhone programme les rappels des prochains épisodes de vos séries et animés commencés, sans envoyer votre bibliothèque à un serveur de notifications. Une option distincte vous avertit quand vous gagnez un titre dans votre profil. Les sorties de films figurent dans l’app sans rappel système. Selon vos réglages, un titre peut apparaître sur l’écran verrouillé. Modifiez ces alertes dans <strong>Profil › Réglages › Suivi</strong> ou retirez l’autorisation dans les réglages de notifications d’iOS.</p>
 
-  <h2>Compte Google et sauvegarde Google Drive</h2>
+  <h2 id="connexion">Connexion et synchronisation facultatives</h2>
 
-  <p>Si vous choisissez <strong>Se connecter avec Google</strong>, l'application conserve sur l'appareil l'identifiant de votre compte Google, votre nom et votre adresse e-mail pour afficher votre compte et retrouver votre sauvegarde. Le SDK de connexion Google conserve ses jetons d'accès dans le trousseau de l'appareil. WatchMeNow ne reçoit pas votre mot de passe Google.</p>
+  <p>Si vous vous connectez, l’app peut synchroniser automatiquement une copie de votre bibliothèque à l’ouverture et après vos modifications. Cette copie au format JSON comprend notamment les titres, la progression, les notes, les favoris, les affiches personnelles et les informations nécessaires pour répercuter les suppressions entre appareils.</p>
 
-  <p>Google traite l'identifiant utilisateur pour enregistrer les autorisations de connexion. Il peut utiliser l'adresse IP pour estimer une localisation approximative et prévenir la fraude. Le manifeste de confidentialité du SDK Google intégré déclare également le nom, l'adresse e-mail et le numéro de téléphone pour le fonctionnement de la connexion, ainsi que des identifiants d'appareil et des données techniques et d'utilisation pour des analyses de ce service. Ces déclarations concernent le service de connexion Google ; WatchMeNow ne demande pas de numéro de téléphone, ne le reçoit pas dans le profil utilisé par l'app et n'accède pas à vos contacts. Consultez les <a href="https://developers.google.com/identity/sign-in/ios/app-privacy">informations de Google sur son SDK de connexion</a>, son <a href="https://github.com/google/GoogleSignIn-iOS/blob/9.0.0/GoogleSignIn/Sources/Resources/PrivacyInfo.xcprivacy">manifeste de confidentialité</a> et sa <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité</a>.</p>
+  <p>La première connexion peut inclure les titres ajoutés sans compte. Si vous changez de compte, l’app conserve séparément sur l’iPhone la bibliothèque précédente pour la retrouver lors d’une prochaine connexion. Les bibliothèques Apple et Google restent distinctes.</p>
 
-  <p>Avec votre autorisation, WatchMeNow accède uniquement au dossier privé de l'application dans <strong>Google Drive</strong> (<code>drive.appdata</code>). Il y enregistre une copie JSON des titres suivis, épisodes vus, notes, affiches personnelles et autres données de votre bibliothèque pour les restaurer et les synchroniser sur vos appareils. Chaque installation utilise un identifiant technique aléatoire pour distinguer son fichier de synchronisation ; il ne s'agit pas d'un identifiant publicitaire. Ce dossier est masqué dans Google Drive et inaccessible aux autres applications. WatchMeNow ne lit ni vos e-mails Gmail ni vos autres fichiers Drive. La connexion Google et la sauvegarde Drive sont indépendantes d'iCloud.</p>
+  <h3 id="apple">Apple et iCloud</h3>
 
-  <h2>Données transmises à TMDB</h2>
+  <p>Avec <strong>Se connecter avec Apple</strong>, WatchMeNow conserve sur l’iPhone l’identifiant fourni par Apple ainsi que le nom et l’adresse e-mail que vous acceptez de partager, si Apple les transmet. Ces informations servent à afficher votre compte et à synchroniser la bonne bibliothèque.</p>
 
-  <p>L'application utilise l'API de <strong>The Movie Database (TMDB)</strong> pour rechercher des titres et obtenir leurs métadonnées, affiches et dates de diffusion. Les titres recherchés ou identifiants des médias sont transmis à TMDB ; comme pour toute connexion Internet, TMDB peut recevoir des données techniques de connexion telles que l'adresse IP et des informations sur l'utilisation de son API. TMDB peut utiliser ces informations pour fournir et analyser son service. Votre identifiant Apple et votre bibliothèque complète ne sont pas envoyés à TMDB. Consultez aussi la <a href="https://www.themoviedb.org/privacy-policy">politique de confidentialité de TMDB</a>.</p>
+  <p>L’app enregistre la copie de votre bibliothèque dans la base privée CloudKit de votre compte iCloud. Elle ne publie pas de profil et tente de supprimer tout ancien profil public créé par une version antérieure.</p>
 
-  <p>Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.</p>
+  <h3 id="google">Google et Google Drive</h3>
 
-  <h2>Services externes de notes</h2>
+  <p>Avec <strong>Se connecter avec Google</strong>, WatchMeNow conserve sur l’iPhone l’identifiant de votre compte, votre nom et votre adresse e-mail pour afficher votre compte et retrouver votre sauvegarde. Le service de connexion Google conserve les jetons d’accès dans le trousseau d’iOS. WatchMeNow ne reçoit pas votre mot de passe Google.</p>
 
-  <p>Les notes des films et séries sont fournies par TMDB. À partir de la version <strong>1.0 (build 7)</strong>, les notes des animés utilisent l'API officielle MyAnimeList, lorsque cet accès est configuré et qu'aucune réponse utilisable n'est déjà en cache :</p>
+  <p>Avec votre autorisation, l’accès à Google Drive se limite au dossier privé de WatchMeNow, masqué dans Drive, grâce à l’autorisation <code>drive.appdata</code>. L’app ne lit ni vos autres fichiers Drive ni vos e-mails Gmail. La synchronisation Google Drive fonctionne indépendamment d’iCloud.</p>
+
+  <p>Pour distinguer les fichiers de synchronisation des différents appareils, WatchMeNow utilise un identifiant aléatoire d’installation associé, lorsqu’il est disponible, à l’identifiant fourni par iOS pour les apps du même éditeur. Cet identifiant technique figure dans le nom et le contenu du fichier Drive. Il ne sert pas à la publicité.</p>
+
+  <p>Google traite l’identifiant utilisateur pour gérer les autorisations. Il peut utiliser l’adresse IP pour estimer une localisation approximative et prévenir la fraude. Le module de connexion Google déclare aussi le nom, l’adresse e-mail et le numéro de téléphone pour la connexion, ainsi que des identifiants d’appareil et des données techniques et d’utilisation pour l’analyse de son service. WatchMeNow ne demande pas votre numéro de téléphone, ne le reçoit pas dans le profil fourni à l’app et n’accède pas à vos contacts.</p>
+
+  <p>Consultez les <a href="https://developers.google.com/identity/sign-in/ios/app-privacy">informations de Google sur la connexion iOS</a>, le <a href="https://github.com/google/GoogleSignIn-iOS/blob/9.0.0/GoogleSignIn/Sources/Resources/PrivacyInfo.xcprivacy">manifeste de confidentialité du module</a> et la <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité de Google</a>.</p>
+
+  <h2 id="catalogue">Catalogue, notes et bandes-annonces</h2>
+
+  <p><strong>The Movie Database (TMDB).</strong> L’app transmet vos recherches de titres ou de personnes, des identifiants de fiches et, selon les fonctions utilisées, des critères tels que les genres et plateformes. Ces requêtes servent à afficher les fiches, les images, les notes, les recommandations et les dates de sortie. L’app peut aussi actualiser les fiches en arrière-plan ou demander à TMDB les affiches manquantes après un import ou une restauration. Les disponibilités par plateforme proviennent de JustWatch via TMDB.</p>
+
+  <p>TMDB peut traiter les données techniques de connexion pour assurer le fonctionnement de son service et en analyser l’utilisation. Consultez la <a href="https://www.themoviedb.org/privacy-policy">politique de confidentialité de TMDB</a>. Ce produit utilise l’API TMDB mais n’est ni approuvé ni certifié par TMDB.</p>
+
+  <p><strong>MyAnimeList.</strong> Pour obtenir la note publique d’un animé, l’app peut envoyer son titre et, si nécessaire, son titre original à l’API officielle de MyAnimeList (<code>api.myanimelist.net</code>), avec un identifiant technique de l’application. Vous n’avez pas besoin d’un compte MyAnimeList.</p>
+
+  <p>Ces services reçoivent l’adresse IP de votre connexion et les données techniques habituelles d’une requête Internet. WatchMeNow ne leur transmet ni vos identifiants Apple ou Google, ni votre nom ou votre e-mail de connexion, ni vos notes personnelles, ni une copie complète de votre bibliothèque. Ces services peuvent conserver des journaux techniques selon leurs propres règles.</p>
+
+  <p><strong>YouTube.</strong> Quand vous passez de l’affiche à la bande-annonce, par le bouton de lecture ou un balayage, l’app charge le lecteur web YouTube intégré et demande le démarrage de la vidéo. YouTube reçoit alors l’identifiant de la vidéo, l’identifiant de l’application et des informations techniques comme l’adresse IP. Le lecteur peut utiliser des cookies et d’autres données de navigation selon les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>. Pour éviter ce chargement, restez sur l’affiche.</p>
+
+  <p>Si vous ouvrez un lien vers YouTube, MyAnimeList ou une plateforme, les règles du service concerné s’appliquent.</p>
+
+  <h2 id="conservation">Durée de conservation</h2>
+
+  <p>Votre bibliothèque reste sur l’appareil jusqu’à ce que vous l’effaciez. Une sauvegarde antérieure peut encore contenir un titre supprimé jusqu’à son remplacement ou son effacement. Les copies synchronisées restent dans le compte cloud choisi jusqu’à leur suppression. Les échanges de l’app avec les services en ligne utilisent HTTPS.</p>
+
+  <p>Les notes MyAnimeList en cache expirent après 24 heures et les notes TMDB après 150 jours. L’app tente de renouveler les fiches TMDB dès 150 jours. Après 180 jours, elle retire les informations périmées, comme les synopsis et les affiches TMDB, lorsqu’elle traite les copies concernées, notamment à l’ouverture, à la sauvegarde, à la restauration ou à la synchronisation. Votre suivi personnel est conservé. Ce traitement ne met pas à jour vos exports ni les fichiers d’un appareil qui n’a pas encore exécuté le nettoyage.</p>
+
+  <h2 id="suppression">Exporter, déconnecter ou supprimer sur iPhone</h2>
+
+  <p>Dans <strong>Profil › Réglages</strong>, vous pouvez exporter votre bibliothèque. Pour retirer un titre, ouvrez sa fiche. Les fichiers exportés, les images partagées et les copies enregistrées hors de l’app restent à supprimer à leur emplacement.</p>
+
+  <h3 id="deconnexion">Déconnecter un compte</h3>
+
+  <p>Dans <strong>Compte et sauvegarde</strong>, <strong>Déconnecter</strong> met fin à la session sur l’iPhone. La bibliothèque reste accessible sur cet appareil et la copie en ligne est conservée.</p>
+
+  <p>Lors de certaines restaurations, l’app conserve une copie de précaution dans <strong>Fichiers › WatchMeNow › Sauvegardes › Avant reconnexion</strong>, en dehors des cinq sauvegardes automatiques. Si une sauvegarde Drive a été supprimée sur un autre appareil, l’app vous demande de confirmer la reprise avant de remplacer une bibliothèque locale non vide et en conserve une copie à cet endroit.</p>
+
+  <h3 id="compte">Supprimer un compte WatchMeNow</h3>
+
+  <p>Ouvrez <strong>Profil › Réglages › Compte et sauvegarde › Supprimer mon compte</strong>. Choisissez l’une des deux options, puis confirmez la suppression définitive.</p>
 
   <ul>
-    <li><strong>MyAnimeList</strong> (<code>api.myanimelist.net</code>) reçoit le titre de l'animé recherché, et si nécessaire son titre original fourni par TMDB, pour retrouver sa fiche et sa note publique. Un identifiant technique de l'application accompagne la requête ; aucun compte MyAnimeList de l'utilisateur n'est requis.</li>
+    <li><strong>Supprimer le compte et garder ma bibliothèque</strong> conserve sur cet iPhone la bibliothèque et ses sauvegardes locales.</li>
+    <li><strong>Supprimer le compte et toutes mes données</strong> efface aussi la bibliothèque de ce compte sur cet iPhone, les sauvegardes locales qui lui sont attribuées, les rappels et les caches de la bibliothèque. Les copies locales des autres comptes et les préférences générales restent sur l’appareil.</li>
   </ul>
 
-  <p>Ces connexions communiquent aussi votre adresse IP et les informations techniques habituelles d'une requête Internet. WatchMeNow ne joint à ces requêtes ni votre nom, ni votre adresse e-mail, ni vos identifiants ou jetons Apple/Google, ni vos notes personnelles, ni votre bibliothèque complète. Aucun compte MyAnimeList n'est nécessaire pour consulter ces notes dans l'app. Les fournisseurs peuvent conserver des journaux techniques selon leurs propres règles ; WatchMeNow ne contrôle pas cette conservation.</p>
+  <p>Dans les deux cas, l’app supprime la copie privée iCloud et tout ancien profil public pour le compte Apple, ou les fichiers de synchronisation WatchMeNow du dossier privé Drive pour le compte Google. Si la suppression à distance échoue, le compte reste connecté et l’effacement local ne commence pas. Si la suppression en ligne réussit mais que l’effacement local échoue, l’app le signale.</p>
 
-  <p>Les liens vers les fiches MyAnimeList, les bandes-annonces YouTube et les sites des plateformes s'ouvrent seulement lorsque vous les choisissez. Le site ou l'application ainsi ouvert applique alors ses propres règles de confidentialité.</p>
+  <p>Votre compte Apple ou Google lui-même reste ouvert. Pour retirer aussi l’autorisation de connexion Apple, ouvrez les réglages de votre compte Apple sur l’iPhone, puis <strong>Se connecter avec Apple › WatchMeNow</strong>. Pour Google, l’app tente de révoquer son accès après la suppression. En cas d’échec, retirez cet accès dans les paramètres de sécurité de votre compte Google.</p>
 
-  <p>Les versions antérieures à <strong>1.0 (build 7)</strong> peuvent aussi contacter <strong>AniList</strong> (<code>graphql.anilist.co</code>) avec le titre recherché et <strong>Jikan</strong> (<code>api.jikan.moe</code>) avec l'identifiant MyAnimeList. Ces appels ont été remplacés par l'API officielle ; l'ancien cache Jikan/AniList est supprimé à l'initialisation du cache de notes d'animés dans le build 7.</p>
+  <p>La suppression n’efface pas les bibliothèques locales des autres appareils. Déconnectez-les pour éviter qu’une ancienne copie soit de nouveau synchronisée. Une reconnexion peut recréer une sauvegarde en ligne à partir de données locales.</p>
 
-  <p>Les versions antérieures à <strong>1.0 (build 5)</strong> peuvent aussi contacter <strong>Cinemeta / Stremio</strong> (<code>v3-cinemeta.strem.io</code>) et <strong>Ratings Aggregator / ElfHosted</strong> (<code>rating-aggregator.elfhosted.com</code>) avec l'identifiant IMDb et le type de contenu pour obtenir des notes IMDb ou Rotten Tomatoes. Ces appels et les liens IMDb/Rotten Tomatoes ont été retirés à partir du build 5. L'ancien cache de ces notes est supprimé lorsque le cache de notes TMDB est initialisé dans cette version.</p>
+  <h3 id="reinitialisation">Réinitialiser WatchMeNow sur cet iPhone</h3>
 
-  <h2>Conservation et sécurité</h2>
+  <p><strong>Profil › Réglages › Réinitialiser l’app</strong> déconnecte le compte et efface les bibliothèques de tous les comptes sur cet iPhone, les historiques, les sauvegardes locales gérées par l’app, les copies de secours, les rappels et l’état des notifications. Le thème et les plateformes choisies sont conservés. Les copies iCloud et Drive restent en ligne. Utilisez <strong>Exporter avant d’effacer</strong> pour conserver les changements qui n’ont pas encore été synchronisés.</p>
 
-  <p>Votre bibliothèque locale est conservée jusqu'à ce que vous supprimiez les titres ou choisissiez de l'effacer. Une copie synchronisée reste dans votre compte iCloud ou Google Drive jusqu'à sa suppression ; une simple déconnexion ne la supprime pas.</p>
+  <h2 id="android">Particularités de la version Android</h2>
 
-  <p>À partir du build 7, les notes MyAnimeList mises en cache expirent après 24 heures ; les notes TMDB expirent après 150 jours. Les données descriptives provenant de TMDB sont renouvelées ou purgées après leur délai de conservation, au plus tard 180 jours pour les copies de la bibliothèque traitées par l'app. Ce nettoyage est effectué quand l'application s'exécute et lors des opérations de sauvegarde, de restauration ou de synchronisation. Il conserve votre suivi personnel. Il ne modifie pas les exports déjà enregistrés hors de l'app ni les fichiers d'un autre appareil qui n'a pas encore exécuté ce nettoyage.</p>
+  <p>Sur Android, la bibliothèque est locale. La sauvegarde automatique facultative conserve une copie privée sur l’appareil, renouvelée au maximum une fois par jour lorsque l’app est ouverte et la bibliothèque non vide. La désactivation de cette option conserve la dernière copie.</p>
 
-  <p>Les échanges réseau de l'app utilisent HTTPS. Les jetons de connexion sont conservés dans le trousseau du système. Les sauvegardes sont privées au compte cloud choisi, et l'application ne vend pas votre bibliothèque ni vos informations de compte.</p>
+  <p>La synchronisation Google Drive, en version bêta, utilise le même dossier privé et la même autorisation <code>drive.appdata</code>. Elle utilise un identifiant d’installation aléatoire pour distinguer les appareils et un identifiant de compte Google pour rattacher la bibliothèque au premier compte choisi. Vous pouvez synchroniser manuellement ou activer la synchronisation automatique dans les réglages. La connexion Apple et iCloud ne sont pas proposées.</p>
 
-  <h2>Suppression et contrôle</h2>
+  <p>Quand le catalogue en ligne est disponible, la version Android utilise TMDB. Les bandes-annonces s’ouvrent dans YouTube ou dans un navigateur. Les procédures de suppression de compte décrites pour iPhone ne figurent pas dans la version Android. <strong>Réinitialiser l’app</strong> ouvre les réglages Android. Effacer les données de stockage de WatchMeNow y supprime la bibliothèque locale, sa copie de sauvegarde et les préférences de l’app sur cet appareil. Vos exports et la sauvegarde Google Drive sont conservés.</p>
 
-  <p>Vous pouvez exporter votre bibliothèque en JSON ou CSV et supprimer des titres depuis l'application.</p>
+  <h2 id="anciennes-versions">Anciennes versions iPhone</h2>
 
-  <p><strong>Déconnecter</strong> retire les informations de connexion de cet appareil. Votre bibliothèque locale et votre copie iCloud ou Google Drive restent disponibles.</p>
+  <p>Avant la version 1.0 (build 7), l’app pouvait contacter AniList (<code>graphql.anilist.co</code>) avec le titre de l’animé et Jikan (<code>api.jikan.moe</code>) avec son identifiant MyAnimeList. Avant le build 5, Cinemeta (<code>v3-cinemeta.strem.io</code>) et Ratings Aggregator (<code>rating-aggregator.elfhosted.com</code>) pouvaient recevoir l’identifiant IMDb et le type de contenu pour obtenir des notes IMDb ou Rotten Tomatoes. Ces appels ont été retirés. Les anciens caches de notes sont supprimés à l’initialisation des caches correspondants.</p>
 
-  <p><strong>Réglages &gt; Compte et sauvegarde &gt; Supprimer mon compte</strong> propose deux choix, suivis d'une confirmation : supprimer le compte en gardant la bibliothèque de cet appareil, ou supprimer le compte et effacer aussi la bibliothèque, les sauvegardes automatiques, les rappels et les caches de cet appareil. Les préférences de l'application sont conservées. Les exports enregistrés hors de l'application doivent être supprimés à leur emplacement.</p>
+  <h2 id="assistance">Assistance et demandes sur vos données</h2>
 
-  <p>Dans les deux cas, l'application supprime la copie de votre bibliothèque dans CloudKit pour un compte Apple, ou tous les fichiers WatchMeNow du dossier privé Google Drive pour un compte Google. Pour Apple, elle supprime aussi tout ancien profil public associé. Pour Google, elle tente de révoquer l'autorisation OAuth après la suppression des fichiers ; si cette révocation échoue, elle vous indique comment retirer l'accès depuis votre compte Google. Si la suppression distante échoue, le compte reste connecté et aucune donnée locale n'est effacée. Si la copie distante a été supprimée mais que l'effacement local échoue, l'application vous indique les données qui restent sur cet appareil.</p>
+  <p>Écrivez à <a href="mailto:support@xquizme.com">support@xquizme.com</a> pour poser une question, signaler une erreur ou demander de l’aide pour consulter, corriger ou supprimer vos données.</p>
 
-  <p><strong>Réglages &gt; Réinitialiser l'app</strong> (tout en bas) efface sur cet appareil la bibliothèque, ses sauvegardes automatiques, les rappels programmés et l'état des notifications : l'application repart comme neuve. Si un compte est connecté, il est d'abord déconnecté, sans supprimer la copie iCloud ou Google Drive : une nouvelle connexion la restaure. Une confirmation est demandée. Les réglages de l'application (thème, plateformes) sont conservés.</p>
-
-  <p>La suppression du compte WatchMeNow ne supprime ni votre compte Apple ni votre compte Google. Pour retirer également l'autorisation <strong>Se connecter avec Apple</strong>, ouvrez les réglages de votre compte Apple sur l'appareil et retirez WatchMeNow de la liste des apps autorisées.</p>
-
-  <p>Si vous utilisez WatchMeNow sur plusieurs appareils, vérifiez que les autres appareils sont déconnectés après la suppression pour éviter qu'ils n'envoient à nouveau une ancienne bibliothèque dans le cloud. Une nouvelle connexion à WatchMeNow pourra recréer une copie distante à partir des données locales encore présentes.</p>
-
-  <h2>Contact</h2>
-
-  <p>Pour toute question sur vos données : <a href="mailto:support@xquizme.com">support@xquizme.com</a>.</p>
+  <p>Dans l’app, <strong>Signaler un problème</strong> prépare un e-mail avec la version de WatchMeNow, son numéro de build, le modèle de l’appareil et la version du système. La bibliothèque n’est pas jointe. Vous pouvez modifier ou annuler le message. Si vous l’envoyez, l’assistance reçoit votre adresse e-mail et les informations que vous choisissez de communiquer pour traiter votre demande.</p>
+  <nav aria-label="Fin de page">
+    <a href="#debut">Haut de page</a>
+    <a href="./">Accueil et assistance</a>
+  </nav>
 </main>
 </body>
 </html>
